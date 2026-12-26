@@ -1,0 +1,152 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  padding: 35px 18px;
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+  color: white;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+header p {
+  color: #cbd5e1;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  max-width: 600px;
+  margin: auto;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: #082f49;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: .6;
+  cursor: wait;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #facc15;
+  outline-offset: 3px;
+}
+
+#status {
+  text-align: center;
+  margin: 25px 0;
+  color: #e0f2fe;
+}
+
+.current {
+  background: rgba(255,255,255,.12);
+  padding: 28px;
+  border-radius: 18px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.current h2 {
+  font-size: 25px;
+  margin-bottom: 18px;
+}
+
+.temperature {
+  font-size: 55px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+
+.condition {
+  font-size: 19px;
+  color: #bae6fd;
+}
+
+#forecastSection h2 {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.day {
+  background: rgba(255,255,255,.12);
+  border-radius: 13px;
+  padding: 20px 10px;
+  text-align: center;
+}
+
+.day h3 {
+  font-size: 15px;
+  margin-bottom: 14px;
+}
+
+.day p {
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.hidden {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .forecast {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 430px) {
+  form {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 28px;
+  }
+
+  .forecast {
+    grid-template-columns: 1fr;
+  }
+}
